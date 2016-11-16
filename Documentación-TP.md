@@ -25,3 +25,8 @@ La idea de nuestro modelo entonces, es tener un conjunto de reglas, que deberán
 ## Implementación de las reglas
 
 Para la implementación de las reglas utilizamos template method. Definimos una regla genérica con algunos pasos implementados, como son la validación del tablero, la selección de los sectores a validar del mismo, y la iteración sobre  éstos que determina su validez. Luego en la implementación más específicas de las reglas, se encuentra el método que tiene la lógica de validación de los sectores propia de cada regla.
+
+
+## Comentarios finales
+
+Como ya se ha dicho, se ha realizado un motor de juegos que soporta la creación de juegos mediante un archivo de configuración, tanto para nuevas versiones de juegos ya probados, como para la invención de nuevos juegos mediante la combinación de las reglas ya implementadas.
